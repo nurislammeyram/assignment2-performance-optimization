@@ -1,7 +1,8 @@
 # Performance Profiling and Optimization of a Data-Intensive Frontend Application
 
 **Assignment 2 – Technical report** · Rendering performance, profiling, memoization, virtualization and code splitting
-Student: ____________________ · Group: __________ · Date: December 2026
+
+Student: Meiramov Nurislam · Group: CSE-2601M · Date: December 2026
 
 ## 1. Objective and scope
 
