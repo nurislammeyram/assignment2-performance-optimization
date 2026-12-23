@@ -1,0 +1,31 @@
+{
+  "name": "employee-dashboard-initial",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:profile": "tsc --noEmit && vite build --mode profile",
+    "preview": "vite preview",
+    "preview:profile": "vite preview --outDir dist-profile"
+  },
+  "dependencies": {
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
+    "lodash": "^4.18.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.28",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "rollup-plugin-visualizer": "^7.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}
