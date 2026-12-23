@@ -1,0 +1,182 @@
+{
+  "initial": {
+    "version": "initial",
+    "assets": [
+      {
+        "file": "assets/index-QnBXDpZM.js",
+        "type": "js",
+        "initial": true,
+        "raw": 1266423,
+        "gzip": 380486,
+        "brotli": 317901
+      },
+      {
+        "file": "assets/html2canvas-CqhIH5O3.js",
+        "type": "js",
+        "initial": false,
+        "raw": 198815,
+        "gzip": 45507,
+        "brotli": 37235
+      },
+      {
+        "file": "assets/index.es-DgraoLRU.js",
+        "type": "js",
+        "initial": false,
+        "raw": 160396,
+        "gzip": 51813,
+        "brotli": 46100
+      },
+      {
+        "file": "assets/purify.es-BKhw-OoW.js",
+        "type": "js",
+        "initial": false,
+        "raw": 32399,
+        "gzip": 12738,
+        "brotli": 11443
+      },
+      {
+        "file": "assets/index-D4nsLR2i.css",
+        "type": "css",
+        "initial": true,
+        "raw": 5175,
+        "gzip": 1744,
+        "brotli": 1484
+      }
+    ],
+    "totals": {
+      "jsFiles": 4,
+      "initialJsFiles": 1,
+      "lazyJsFiles": 3,
+      "initialJsRaw": 1266423,
+      "initialJsGzip": 380486,
+      "initialJsBrotli": 317901,
+      "totalJsRaw": 1658033,
+      "totalJsGzip": 490544,
+      "lazyJsRaw": 391610,
+      "lazyJsGzip": 110058,
+      "cssRaw": 5175
+    }
+  },
+  "optimized": {
+    "version": "optimized",
+    "assets": [
+      {
+        "file": "assets/CartesianChart-DTuyeT3J.js",
+        "type": "js",
+        "initial": false,
+        "raw": 406715,
+        "gzip": 112887,
+        "brotli": 95004
+      },
+      {
+        "file": "assets/jspdf.es.min-CTvMfS7c.js",
+        "type": "js",
+        "initial": false,
+        "raw": 399028,
+        "gzip": 127045,
+        "brotli": 107862
+      },
+      {
+        "file": "assets/react-vendor-CD_GhItQ.js",
+        "type": "js",
+        "initial": true,
+        "raw": 255541,
+        "gzip": 79982,
+        "brotli": 69283
+      },
+      {
+        "file": "assets/html2canvas-CPrmOzHZ.js",
+        "type": "js",
+        "initial": false,
+        "raw": 198826,
+        "gzip": 45514,
+        "brotli": 37253
+      },
+      {
+        "file": "assets/index.es-D31w3OBI.js",
+        "type": "js",
+        "initial": false,
+        "raw": 160437,
+        "gzip": 51841,
+        "brotli": 46131
+      },
+      {
+        "file": "assets/AnalyticsPage-CZoJFJtx.js",
+        "type": "js",
+        "initial": false,
+        "raw": 74968,
+        "gzip": 20850,
+        "brotli": 18404
+      },
+      {
+        "file": "assets/index-J-h-Lh0F.js",
+        "type": "js",
+        "initial": true,
+        "raw": 53152,
+        "gzip": 18918,
+        "brotli": 17160
+      },
+      {
+        "file": "assets/purify.es-BKhw-OoW.js",
+        "type": "js",
+        "initial": false,
+        "raw": 32399,
+        "gzip": 12738,
+        "brotli": 11443
+      },
+      {
+        "file": "assets/jspdf.plugin.autotable-BtKSFWL8.js",
+        "type": "js",
+        "initial": false,
+        "raw": 30194,
+        "gzip": 9592,
+        "brotli": 8700
+      },
+      {
+        "file": "assets/EmployeeDetailsModal-Aw8-WrCL.js",
+        "type": "js",
+        "initial": false,
+        "raw": 16709,
+        "gzip": 6045,
+        "brotli": 5510
+      },
+      {
+        "file": "assets/index-DBEHNHV_.css",
+        "type": "css",
+        "initial": true,
+        "raw": 5279,
+        "gzip": 1783,
+        "brotli": 1518
+      },
+      {
+        "file": "assets/ReportsPage-DVJVV3PG.js",
+        "type": "js",
+        "initial": false,
+        "raw": 3069,
+        "gzip": 1155,
+        "brotli": 1026
+      },
+      {
+        "file": "assets/rolldown-runtime-BLXQ4ufn.js",
+        "type": "js",
+        "initial": true,
+        "raw": 779,
+        "gzip": 450,
+        "brotli": 390
+      }
+    ],
+    "totals": {
+      "jsFiles": 12,
+      "initialJsFiles": 3,
+      "lazyJsFiles": 9,
+      "initialJsRaw": 309472,
+      "initialJsGzip": 99350,
+      "initialJsBrotli": 86833,
+      "totalJsRaw": 1631817,
+      "totalJsGzip": 487017,
+      "lazyJsRaw": 1322345,
+      "lazyJsGzip": 387667,
+      "cssRaw": 5279
+    }
+  }
+}

@@ -1,0 +1,98 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+    .viz-root { --surface-1:#ffffff; --text-primary:#191919; --text-secondary:#666666; --series-1:#257de0; --series-2:#f47230; --axis:#d0d0d0; }
+    body { margin:0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+    .viz-root { background:var(--surface-1); color:var(--text-primary); padding:20px 24px 16px; width:max-content; box-sizing:border-box; }
+    h1 { font-size:18px; margin:0 0 4px; } p.sub { margin:0 0 14px; color:var(--text-secondary); font-size:13px; }
+    .legend { display:flex; gap:18px; font-size:13px; color:var(--text-secondary); margin-bottom:12px; }
+    .legend i { display:inline-block; width:12px; height:12px; border-radius:2px; margin-right:6px; vertical-align:-1px; }
+    .grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:18px 22px; }
+    .panel { margin:0; } figcaption { display:flex; white-space:nowrap; gap:8px; justify-content:space-between; font-size:13px; font-weight:600; margin-bottom:8px; width:310px; }
+    .chg { color:var(--text-primary); font-variant-numeric:tabular-nums; }
+    .lbl { font-size:12px; fill:var(--text-secondary); } .val { font-size:12px; fill:var(--text-primary); font-variant-numeric:tabular-nums; }
+    .initial { fill:var(--series-2); } .optimized { fill:var(--series-1); } .axis { stroke:var(--axis); stroke-width:1; }
+  </style></head><body><div class="viz-root">
+    <h1>Initial vs optimized – key metrics (median of repeated runs)</h1>
+    <p class="sub">Each panel has its own linear scale. Percentages: reduction for lower-is-better metrics, increase for the Lighthouse score.</p>
+    <div class="legend"><span><i style="background:var(--series-2)"></i>Initial</span><span><i style="background:var(--series-1)"></i>Optimized</span></div>
+    <div class="grid"><figure class="panel">
+    <figcaption><span>Initial JavaScript (gzip)</span><span class="chg">−73.9 %</span></figcaption>
+    <svg width="310" height="56" role="img" aria-label="Initial JavaScript (gzip): initial 372, optimized 97">
+      <line x1="78" x2="78" y1="0" y2="54" class="axis"/>
+      <text x="70" y="16" text-anchor="end" class="lbl">Initial</text>
+      <path d="M78,1 h154 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-154 z" class="initial"/>
+      <text x="242" y="16" class="val">372 KB</text>
+      <text x="70" y="46" text-anchor="end" class="lbl">Optimized</text>
+      <path d="M78,31 h37.25592006013362 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-37.25592006013362 z" class="optimized"/>
+      <text x="125.25592006013362" y="46" class="val">97 KB</text>
+    </svg></figure><figure class="panel">
+    <figcaption><span>Lighthouse score, mobile</span><span class="chg">+67 %</span></figcaption>
+    <svg width="310" height="56" role="img" aria-label="Lighthouse score, mobile: initial 60, optimized 100">
+      <line x1="78" x2="78" y1="0" y2="54" class="axis"/>
+      <text x="70" y="16" text-anchor="end" class="lbl">Initial</text>
+      <path d="M78,1 h90.8 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-90.8 z" class="initial"/>
+      <text x="178.8" y="16" class="val">60</text>
+      <text x="70" y="46" text-anchor="end" class="lbl">Optimized</text>
+      <path d="M78,31 h154 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-154 z" class="optimized"/>
+      <text x="242" y="46" class="val">100</text>
+    </svg></figure><figure class="panel">
+    <figcaption><span>First Contentful Paint</span><span class="chg">−94.1 %</span></figcaption>
+    <svg width="310" height="56" role="img" aria-label="First Contentful Paint: initial 1,564, optimized 92">
+      <line x1="78" x2="78" y1="0" y2="54" class="axis"/>
+      <text x="70" y="16" text-anchor="end" class="lbl">Initial</text>
+      <path d="M78,1 h154 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-154 z" class="initial"/>
+      <text x="242" y="16" class="val">1,564 ms</text>
+      <text x="70" y="46" text-anchor="end" class="lbl">Optimized</text>
+      <path d="M78,31 h5.294117647058824 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-5.294117647058824 z" class="optimized"/>
+      <text x="93.29411764705883" y="46" class="val">92 ms</text>
+    </svg></figure><figure class="panel">
+    <figcaption><span>JS heap after load</span><span class="chg">−94.2 %</span></figcaption>
+    <svg width="310" height="56" role="img" aria-label="JS heap after load: initial 79.8, optimized 4.6">
+      <line x1="78" x2="78" y1="0" y2="54" class="axis"/>
+      <text x="70" y="16" text-anchor="end" class="lbl">Initial</text>
+      <path d="M78,1 h154 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-154 z" class="initial"/>
+      <text x="242" y="16" class="val">79.8 MB</text>
+      <text x="70" y="46" text-anchor="end" class="lbl">Optimized</text>
+      <path d="M78,31 h5.157207039514429 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-5.157207039514429 z" class="optimized"/>
+      <text x="93.15720703951443" y="46" class="val">4.6 MB</text>
+    </svg></figure><figure class="panel">
+    <figcaption><span>Search: interaction latency</span><span class="chg">−99.07 %</span></figcaption>
+    <svg width="310" height="56" role="img" aria-label="Search: interaction latency: initial 1,712, optimized 16">
+      <line x1="78" x2="78" y1="0" y2="54" class="axis"/>
+      <text x="70" y="16" text-anchor="end" class="lbl">Initial</text>
+      <path d="M78,1 h154 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-154 z" class="initial"/>
+      <text x="242" y="16" class="val">1,712 ms</text>
+      <text x="70" y="46" text-anchor="end" class="lbl">Optimized</text>
+      <path d="M78,31 h1 a1,1 0 0 1 1,1 v20 a1,1 0 0 1 -1,1 h-1 z" class="optimized"/>
+      <text x="86" y="46" class="val">16 ms</text>
+    </svg></figure><figure class="panel">
+    <figcaption><span>Sort: interaction latency</span><span class="chg">−98.8 %</span></figcaption>
+    <svg width="310" height="56" role="img" aria-label="Sort: interaction latency: initial 1,992, optimized 24">
+      <line x1="78" x2="78" y1="0" y2="54" class="axis"/>
+      <text x="70" y="16" text-anchor="end" class="lbl">Initial</text>
+      <path d="M78,1 h154 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-154 z" class="initial"/>
+      <text x="242" y="16" class="val">1,992 ms</text>
+      <text x="70" y="46" text-anchor="end" class="lbl">Optimized</text>
+      <path d="M78,31 h1 a1,1 0 0 1 1,1 v20 a1,1 0 0 1 -1,1 h-1 z" class="optimized"/>
+      <text x="86" y="46" class="val">24 ms</text>
+    </svg></figure><figure class="panel">
+    <figcaption><span>Select row: rows re-rendered</span><span class="chg">−99.999 %</span></figcaption>
+    <svg width="310" height="56" role="img" aria-label="Select row: rows re-rendered: initial 70,000, optimized 1">
+      <line x1="78" x2="78" y1="0" y2="54" class="axis"/>
+      <text x="70" y="16" text-anchor="end" class="lbl">Initial</text>
+      <path d="M78,1 h154 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-154 z" class="initial"/>
+      <text x="242" y="16" class="val">70,000</text>
+      <text x="70" y="46" text-anchor="end" class="lbl">Optimized</text>
+      <path d="M78,31 h1 a1,1 0 0 1 1,1 v20 a1,1 0 0 1 -1,1 h-1 z" class="optimized"/>
+      <text x="86" y="46" class="val">1</text>
+    </svg></figure><figure class="panel">
+    <figcaption><span>Idle 5 s: React commit time</span><span class="chg">−99.976 %</span></figcaption>
+    <svg width="310" height="56" role="img" aria-label="Idle 5 s: React commit time: initial 2,935, optimized 0.7">
+      <line x1="78" x2="78" y1="0" y2="54" class="axis"/>
+      <text x="70" y="16" text-anchor="end" class="lbl">Initial</text>
+      <path d="M78,1 h154 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-154 z" class="initial"/>
+      <text x="242" y="16" class="val">2,935 ms</text>
+      <text x="70" y="46" text-anchor="end" class="lbl">Optimized</text>
+      <path d="M78,31 h1 a1,1 0 0 1 1,1 v20 a1,1 0 0 1 -1,1 h-1 z" class="optimized"/>
+      <text x="86" y="46" class="val">0.7 ms</text>
+    </svg></figure></div>
+  </div></body></html>

@@ -1,0 +1,38 @@
+{
+  "initial": {
+    "idle5s": {
+      "App": 5,
+      "Layout": 5,
+      "EmployeesPage": 5,
+      "StatsPanel": 5,
+      "Toolbar": 5,
+      "EmployeeTable": 5,
+      "TableHeader": 5,
+      "EmployeeRow": 50000,
+      "PerformanceBar": 50000
+    },
+    "selectRow": {
+      "App": 10,
+      "Layout": 10,
+      "EmployeesPage": 10,
+      "StatsPanel": 10,
+      "Toolbar": 10,
+      "EmployeeTable": 10,
+      "TableHeader": 10,
+      "EmployeeRow": 100000,
+      "PerformanceBar": 100000
+    }
+  },
+  "optimized": {
+    "idle5s": {
+      "Clock": 5
+    },
+    "selectRow": {
+      "App": 1,
+      "EmployeesPage": 1,
+      "Toolbar": 1,
+      "EmployeeTable": 1,
+      "EmployeeRow": 1
+    }
+  }
+}
